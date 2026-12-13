@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZELLE | Luxury Collection</title>
+    <link rel="stylesheet" href="zelle.css">
+</head>
+<body>
+    <!-- WELCOME POP UP -->
+    <div class="welcome-popup" id="welcomePopup">
+        <div class="welcome-box" id="welcomeBox">
+        <h1>ZELLE</h1>
+        <p>Welcome to ZELLE, where elegance meets sophistication. Explore our luxurious collection and indulge in the art of refinement.</p>
+        <div class="welcomeBtn">
+            <button id="enterBtn">🎵 ENTER WITH MUSIC</button>
+            <button id="enterBtnNoMusic">🔇 ENTER WITHOUT MUSIC</button>
+        </div>
+        </div>
+    </div>
+    <!-- HERO SECTION -->   
+    <div class="hero-section" id="home">
+    <!-- Background video -->
+        <video class="hero-video" id="perfumeVideo" autoplay muted loop playsinline preload="auto" poster="images/bottle-closed.jpg">
+           <source src="videos/zelle-animated.mp4" type="video/mp4">
+        </video>
+        <button class="sound-btn" id="heroSoundBtn">♫ SOUND ON</button>
+        <!-- HERO NAVBAR -->
+        <header class="hero-header">
+            <div class="zelle-logo">
+                <h1 class="logo">ZELLE</h1>
+            </div>
+            <nav class="navbar">
+                <a href="#home">HOME</a>
+                <a href="#collections">COLLECTIONS</a>
+                <a href="#products">PRODUCTS</a>
+                <a href="#ourstory">OUR STORY</a>
+                <a href="#experience">EXPERIENCE</a>
+                <a href="#reviews">REVIEWS</a>
+            </nav>
+        </header>
+        <!-- HERO HEADINGS -->
+        <main class="hero-main" id="home">
+            <div class="hero-content">
+                <p class="hero-subtitle">THE ART OF ELEGANCE</p>
+                <h2>Elegance That<br>Defines You.</h2>
+                <p class="hero-description">Discover timeless beauty, sophistication and luxury with ZELLE.</p>
+                <a href="#collections" class="hero-btn">
+                   <span>EXPLORE COLLECTION</span>
+                </a>
+            </div>
+        </main>
+    </div>
+    <section class="our-collection" id="collections">
+        <div class="collection-content">
+            <h2>Our COLLECTIONS</h2>
+        </div>
+        <div class="collections">
+            <video class="collection-video" id="collectionVideo" autoplay muted loop playsinline preload="auto" poster="images/bottle-closed.jpg">
+                <source src="videos/collection-animated.mp4" type="video/mp4">
+            </video>
+        </div>
+        <button class="sound-btn" id="collectionSoundBtn">♫ SOUND ON</button>
+    </section>
+<!-- PRODUCTS SECTION -->
+    <section class="products-section" id="products">
+        <div class="products-video-stage" id="productsVideoStage">
+            <video class="products-intro-video" id="productsIntroVideo" muted playsinline webkit-playsinline preload="auto">
+                <source src="videos/product-opening.mp4" type="video/mp4">
+            </video>
+        </div>
+        <button class="products-sound-btn" id="productsSoundBtn">
+    🔇 SOUND OFF
+        </button>
+        <div class="products-content" id="productsContent"> 
+            <div class="products-intro">
+                <p class="products-subtitle">THE ART OF FRAGRANCE</p>
+                <h2>DISCOVER YOUR SIGNATURE</h2>
+                <p>Ten fragrances. Ten different expressions of elegance.</p>
+            </div>
+            <div class="products-showcase">
+                <div class="product-page active" id="productPage1">
+                    <div class="product-heading">
+                        <h3>THE FIRST IMPRESSION</h3>
+                        <p>Discover our exclusive fragrances.</p>
+                    </div>
+                    <div class="products-grid">
+                        <div class="product-card" data-product="velvet-rose">
+                            <div class="product-image">
+                                <img src="images/perfume1.png" alt="Velvet Rose Perfume">
+                            </div>
+                            <h4>VELVET ROSE</h4>
+                            <p>Floral & Romantic</p>
+                        </div>
+                        <div class="product-card" data-product="oud-royale">
+                            <div class="product-image">
+                                <img src="images/perfume2.png" alt="Oud Royale Perfume">
+                            </div>
+                            <h4>OUD ROYALE</h4>
+                            <p>Rich & Mysterious</p>
+                        </div>
+                        <div class="product-card" data-product="golden-aura">
+                            <div class="product-image">
+                                <img src="images/perfume3.png" alt="Golden Aura Perfume">
+                            </div>
+                            <h4>GOLDEN AURA</h4>
+                            <p>Warm & Radiant</p>
+                        </div>
+                        <div class="product-card" data-product="midnight-noir">
+                            <div class="product-image">
+                                <img src="images/perfume4.png" alt="Midnight Noir Perfume">
+                            </div>
+                            <h4>MIDNIGHT NOIR</h4>
+                            <p>Dark & Sophisticated</p>
+                        </div>
+                        <div class="product-card" data-product="rose-elixir">
+                            <div class="product-image">
+                                <img src="images/perfume5.png" alt="Rose Elixir Perfume">
+                            </div>
+                            <h4>ROSE ELIXIR</h4>
+                            <p>Delicate & Elegant</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-page" id="productPage2">
+                    <div class="product-heading">
+                        <h3>THE NEXT EXPRESSION</h3>
+                        <p>Explore five more extraordinary fragrances.</p>
+                    </div>
+                    <div class="products-grid">
+                        <div class="product-card" data-product="sapphire-mist">
+                            <div class="product-image">
+                                <img src="images/perfume6.png" alt="Sapphire Mist Perfume">
+                            </div>
+                            <h4>SAPPHIRE MIST</h4>
+                            <p>Fresh & Enchanting</p>
+                        </div>
+                        <div class="product-card" data-product="amber-essence">
+                            <div class="product-image">
+                                <img src="images/perfume7.png" alt="Amber Essence Perfume">
+                            </div>
+                            <h4>AMBER ESSENCE</h4>
+                            <p>Warm & Sensual</p>
+                        </div>
+                        <div class="product-card" data-product="crystal-bloom">
+                            <div class="product-image">
+                                <img src="images/perfume8.png" alt="Crystal Bloom Perfume">
+                            </div>
+                            <h4>CRYSTAL BLOOM</h4>
+                            <p>Light & Graceful</p>
+                        </div>
+                        <div class="product-card" data-product="rose-musk">
+                            <div class="product-image">
+                                <img src="images/perfume9.png" alt="Rose Musk Perfume">
+                            </div>
+                            <h4>ROSE MUSK</h4>
+                            <p>Soft & Captivating</p>
+                        </div>
+                        <div class="product-card" data-product="imperial-gold">
+                            <div class="product-image">
+                                <img src="images/perfume10.png" alt="Imperial Gold Perfume">
+                            </div>
+                            <h4>IMPERIAL GOLD</h4>
+                            <p>Bold & Luxurious</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="product-navigation">
+                <button class="product-prev" id="productPrev">← PREVIOUS</button>
+                <span class="product-counter" id="productCounter">01 / 02</span>
+                <button class="product-next" id="productNext">NEXT →</button>
+            </div>
+            <div class="product-details" id="productDetails">
+                <div class="product-details-content">
+                    <p class="details-subtitle">YOUR SIGNATURE FRAGRANCE</p>
+                    <h2 id="detailName">VELVET ROSE</h2>
+                    <p id="detailDescription">Discover the art of timeless elegance.</p>
+                    <button class="details-close" id="detailsClose">CLOSE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- ABOUT US SECTION -->
+    <section class="about-us" id="ourstory">
+        <video class="about-video" id="aboutVideo" autoplay muted loop playsinline preload="auto">
+           <source src="videos/about-awakening.mp4" type="video/mp4">
+        </video>
+        <button class="about-sound-btn" id="aboutSoundBtn">🔇 SOUND OFF</button>
+        <div class="about-overlay"></div>
+            <div class="our-story">
+                <div class="aboutus-headings">
+                    <p class="about-subtitle">DISCOVER OUR STORY</p>
+                    <h2 class="about-heading">ABOUT <span>ZELLE</span></h2>
+                    <h3 class="about-tagline">Beyond Fragrance.<br>Beyond Ordinary.</h3>
+                    <p class="about-para">
+                    At ZELLE, fragrance is more than a scent.
+                    It is an expression of individuality, elegance
+                    and unforgettable moments. Every creation
+                    reflects our passion for transforming emotions
+                    into extraordinary fragrances.
+                    </p>
+                    <a href="#collections" class="about-btn">DISCOVER OUR WORLD →</a>
+                </div>
+            </div>
+    </section>
+     <!-- EXPERIENCE SECTION -->
+      <section class="experience-section" id="experience">
+        <div class="experience-content">
+            <h2 class="experience-subtitle">THE ZELLE EXPERIENCE</h2>
+            <h3 class="experience-heading">Where Elegance Meets Sophistication</h3>
+            <p class="experience-description">Immerse yourself in the world of ZELLE, where every fragrance tells a story and every scent evokes a memory. Experience the art of elegance and sophistication like never before.</p>
+        </div>
+        <div class="experience-cards">
+            <div class="experience-card">
+                <div class="experience-img">
+                    <img src="images/experience1.jpg" alt="Experience 1">
+                </div>
+                <div class="experience-card-content">
+                    <span>01</span>
+                    <h4>THE FINEST INGREDIENTS</h4>
+                    <p>Inspired by nature. Created with the finest elements.</p>
+                </div>
+            </div>
+            <div class="experience-card">
+                <div class="experience-img">
+                    <img src="images/experience2.jpg" alt="Experience 2">
+                </div>
+                <div class="experience-card-content">
+                    <span>02</span>
+                    <h4>THE ART OF CRAFTSMANSHIP</h4>
+                    <p>Every detail reflects our passion for perfection.</p>
+                </div>
+            </div>
+            <div class="experience-card">
+                <div class="experience-img">
+                    <img src="images/experience3.jpg" alt="Experience 3">
+                </div>
+                <div class="experience-card-content">
+                    <span>03</span>
+                    <h4>A LASTING IMPRESSION</h4>
+                    <p>More than a scent. A memory that stays.</p>
+                </div>
+            </div>
+        </div>
+      </section>
+        <!-- REVIEWS SECTION -->
+      <section class="reviews-section" id="reviews">
+        <div class="reviews-video-container">
+            <video class="reviews-video" id="reviewsVideo" autoplay muted loop playsinline preload="auto">
+               <source src="videos/reviews-animated.mp4" type="video/mp4">
+            </video>
+            <button class="reviews-sound-btn" id="reviewsSoundBtn">🔇 SOUND OFF</button>
+            <h2 class="reviews-heading">WHAT OUR CUSTOMERS SAY</h2>
+        </div>
+      </section>
+      <!-- FOOTER -->
+      <footer class="zelle-footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <!-- BRAND -->
+                 <div class="footer-brand">
+                    <h2>ZELLE</h2>
+                    <span>THE ART OF ELEGANCE</span>
+                    <p>
+                        Discover the essence of luxury.
+                        Experience fragrances crafted to leave
+                        an unforgettable impression.
+                    </p>
+                </div>
+                <!-- EXPLORE -->
+                 <div class="footer-links">
+                    <h3>EXPLORE</h3>
+                    <a href="#home">Home</a>
+                    <a href="#ourstory">Our Story</a>
+                    <a href="#collections">Collections</a>
+                    <a href="#products">Our Fragrances</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#reviews">Reviews</a>
+                </div>
+                <!-- CONNECT -->
+                 <div class="footer-links">
+                    <h3>CONNECT</h3>
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Pinterest</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <!-- BRAND MESSAGE -->
+                 <div class="footer-message">
+                    <h3>BEYOND FRAGRANCE.</h3>
+                    <p>Beyond Ordinary.</p>
+                    <a href="#collections" class="footer-discover">
+                        DISCOVER OUR COLLECTION <span>→</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>© 2026 ZELLE. ALL RIGHTS RESERVED.</p>
+                <p>CRAFTED WITH ELEGANCE.</p>
+            </div>
+        </div>
+    </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
